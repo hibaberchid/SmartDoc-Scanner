@@ -1,0 +1,41 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuration locale
+.vscode/
+.idea/
+.env
+.streamlit/secrets.toml
+
+# Dataset et archives
+data/raw/
+data/test/
+*.tar.gz
+*.avi
+
+# Images dérivées du dataset
+results/preprocessing/
+results/edges/
+results/hough/
+results/contours/
+results/corrected/
+results/pipeline/*/
+results/evaluation/*.png
+
+# Anciennes versions
+app_v1.py
+results/corrected_v1/
+results/contours_v1/
+
+# Fichiers temporaires
+*.tmp
+Thumbs.db
+.DS_Store
+# Visual Studio
+.vs/
